@@ -1,0 +1,30 @@
+<!-- my_flask_app/templates/login.html -->
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row justify-content-center">
+  <div class="col-12 col-sm-10 col-md-6 col-lg-4">
+
+    <h2 class="h4 mb-3 text-center">Đăng nhập</h2>
+
+    <form method="post" class="row g-3" novalidate>
+      <div class="col-12">
+        <label for="username" class="form-label">Tên đăng nhập</label>
+        <input id="username" name="username" class="form-control" required />
+      </div>
+
+      <div class="col-12">
+        <label for="password" class="form-label">Mật khẩu</label>
+        <input id="password" name="password" type="password"
+               class="form-control" required />
+      </div>
+
+      <div class="col-12 d-grid">
+        <button class="btn btn-primary">Đăng nhập</button>
+      </div>
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}

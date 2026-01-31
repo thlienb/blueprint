@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="h4 mb-3">Tìm kiếm sản phẩm</h2>
+
+<form method="POST" class="row g-3 mb-4">
+  <div class="col-md-8">
+    <input
+      type="text"
+      name="searchInput"
+      class="form-control"
+      placeholder="Nhập tên hoặc loại sản phẩm"
+      value="{{ search_text }}"
+    />
+  </div>
+  <div class="col-md-4">
+    <button type = "submit" class="btn btn-primary w-100">Tìm kiếm</button>
+  </div>
+</form>
+
+{% if table %}
+{{ table | safe }}
+{% endif %}
+{% endblock %}
